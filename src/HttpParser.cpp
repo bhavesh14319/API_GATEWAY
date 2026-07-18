@@ -1,4 +1,5 @@
 #include "HttpParser.h"
+#include <iostream>
 #include <sstream>
 
 
@@ -15,6 +16,8 @@ HttpRequest HttpParser::parseRequest(const std::string& request){
 //         Connection: keep-alive
 //
 
+        std::cout << "Request: \n [" << request << "\n ]" << std::endl;
+
         HttpRequest httpRequest;
         std::istringstream requestStream(request);
 
@@ -27,9 +30,10 @@ HttpRequest HttpParser::parseRequest(const std::string& request){
         requestStream >> httpRequest.version;
 
         //now consume the \n of first line to go to second line in stream
-        requestStream.ignore();
+       
         
         std::string line;
+        std::getline(requestStream,line);
 
         while(std::getline(requestStream,line)){
             if(line.empty()|| line=="\r"){

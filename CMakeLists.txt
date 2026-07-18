@@ -12,5 +12,18 @@ add_executable(
     src/main.cpp
     src/TCPServer.cpp
     src/HttpParser.cpp
+    src/Router.cpp
+    src/HttpResponse.cpp
+
+    # Services
+    src/Services/OrderService.cpp
+
+
+    # Handlers
+    src/Handlers/OrderHandler.cpp
+    src/Handlers/HealthHandler.cpp
+   
+    src/Handlers/UserHandler.cpp
+
 
 )

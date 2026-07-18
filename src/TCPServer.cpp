@@ -5,18 +5,21 @@
 #include <unistd.h>
 #include <iostream>
 #include "HttpParser.h"
+#include "Router.h"
 
 TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1) {};
 
-void TCPServer::start() {
+void TCPServer::start()
+{
     createSocket();
     bindSocket();
     listenSocket();
     acceptConnections();
 };
 
-void TCPServer::createSocket(){
-    m_serverSocket = socket(AF_INET,SOCK_STREAM,0);
+void TCPServer::createSocket()
+{
+    m_serverSocket = socket(AF_INET, SOCK_STREAM, 0);
 
     if (m_serverSocket < 0)
     {
@@ -35,14 +38,13 @@ void TCPServer::bindSocket()
 
     if (bind(
             m_serverSocket,
-            reinterpret_cast<sockaddr*>(&serverAddr),
+            reinterpret_cast<sockaddr *>(&serverAddr),
             sizeof(serverAddr)) < 0)
     {
         std::cerr << "Bind failed\n";
         exit(EXIT_FAILURE);
     }
 }
-
 
 void TCPServer::listenSocket()
 {
@@ -57,6 +59,7 @@ void TCPServer::listenSocket()
 
 void TCPServer::acceptConnections()
 {
+    Router router;
     while (true)
     {
         int clientSocket = accept(m_serverSocket, nullptr, nullptr);
@@ -69,7 +72,6 @@ void TCPServer::acceptConnections()
 
         std::cout << "Client connected\n";
 
-
         char buffer[4096] = {};
 
         ssize_t bytesRead = recv(
@@ -78,6 +80,7 @@ void TCPServer::acceptConnections()
             sizeof(buffer),
             0);
 
+        HttpResponse response;
         if (bytesRead > 0)
         {
             std::cout << "Received:\n";
@@ -87,33 +90,28 @@ void TCPServer::acceptConnections()
             std::cout << "Method " << req.method << std::endl;
             std::cout << "Path " << req.path << std::endl;
             std::cout << "Version " << req.version << std::endl;
-            
+
             std::cout << std::endl;
 
-
-            for(auto it : req.header){
-                std::cout << it.first << " " << it.second  << std::endl;
+            for (auto it : req.header)
+            {
+                std::cout << it.first << " " << it.second << std::endl;
             }
-            
-            std::cout << req.body << std::endl;
+
+            std::cout <<"Body " << req.body << std::endl;
+
+            response = router.route(req);
         }
-
-
-
-
-        const char* response =
-            "HTTP/1.1 200 OK\r\n"
-            "Content-Type: text/plain\r\n"
-            "Content-Length: 11\r\n"
-            "\r\n"
-            "Hello World";
+        std::string res = response.serialize();
 
         send(
             clientSocket,
-            response,
-            strlen(response),
+            res.c_str(),
+            res.size(),
             0);
 
+        std::cout << "Closing socket " << clientSocket << std::endl;
         close(clientSocket);
+        std::cout << "Closed socket " << clientSocket << std::endl;
     }
 }

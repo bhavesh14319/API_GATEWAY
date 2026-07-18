@@ -1,3 +1,0 @@
-/home/ubuntu/Projects/CPP_API_GATEWAY/build/CMakeFiles/api_gateway.dir
-/home/ubuntu/Projects/CPP_API_GATEWAY/build/CMakeFiles/edit_cache.dir
-/home/ubuntu/Projects/CPP_API_GATEWAY/build/CMakeFiles/rebuild_cache.dir

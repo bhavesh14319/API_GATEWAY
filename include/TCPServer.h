@@ -6,11 +6,11 @@ class TCPServer{
         void start();
 
     private:
-        int m_port;
-        int m_serverSocket;
+         int m_port;
+    int m_serverSocket;
 
-        void createSocket();
-        void bindSocket();
-        void listenSocket();
-        void acceptConnections();
+    void createSocket();
+    void bindSocket();
+    void listenSocket();
+    void acceptConnections();
 };
