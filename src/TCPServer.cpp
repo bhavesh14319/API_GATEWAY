@@ -95,7 +95,7 @@ void TCPServer::acceptConnections()
 
             for (auto it : req.header)
             {
-                std::cout << it.first << " " << it.second << std::endl;
+                std::cout << "Header: "<<  it.first << " " << it.second << std::endl;
             }
 
             std::cout <<"Body " << req.body << std::endl;

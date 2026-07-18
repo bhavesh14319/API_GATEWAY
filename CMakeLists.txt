@@ -15,8 +15,11 @@ add_executable(
     src/Router.cpp
     src/HttpResponse.cpp
 
+    
+
     # Services
     src/Services/OrderService.cpp
+    src/Services/ExchangeSimulator.cpp
 
 
     # Handlers
@@ -24,6 +27,10 @@ add_executable(
     src/Handlers/HealthHandler.cpp
    
     src/Handlers/UserHandler.cpp
+
+    #repository
+
+    src/Repository/OrderRepository.cpp
 
 
 )

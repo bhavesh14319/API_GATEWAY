@@ -7,7 +7,10 @@ Order OrderService::createOrder(const Order& order){
     Order newOrder =order;
 
     newOrder.orderId = ++m_nextOrderId;
-    newOrder.status = "OK";
+    
+    newOrder = m_exchangeSimulator.processOrder(newOrder);
+
+    m_orderRespository.save(newOrder);
 
     return newOrder;
 

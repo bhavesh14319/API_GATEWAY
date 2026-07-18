@@ -1,0 +1,3 @@
+/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles/api_gateway.dir
+/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles/edit_cache.dir
+/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles/rebuild_cache.dir
