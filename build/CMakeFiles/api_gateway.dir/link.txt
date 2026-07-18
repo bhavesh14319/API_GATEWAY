@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/api_gateway.dir/src/main.cpp.o CMakeFiles/api_gateway.dir/src/TCPServer.cpp.o CMakeFiles/api_gateway.dir/src/HttpParser.cpp.o -o api_gateway 

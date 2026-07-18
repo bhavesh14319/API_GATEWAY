@@ -1,0 +1,119 @@
+#include "TCPServer.h"
+#include <sys/socket.h>
+#include <arpa/inet.h>
+#include <cstring>
+#include <unistd.h>
+#include <iostream>
+#include "HttpParser.h"
+
+TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1) {};
+
+void TCPServer::start() {
+    createSocket();
+    bindSocket();
+    listenSocket();
+    acceptConnections();
+};
+
+void TCPServer::createSocket(){
+    m_serverSocket = socket(AF_INET,SOCK_STREAM,0);
+
+    if (m_serverSocket < 0)
+    {
+        std::cerr << "Failed to create socket\n";
+        exit(EXIT_FAILURE);
+    }
+}
+
+void TCPServer::bindSocket()
+{
+    sockaddr_in serverAddr{};
+
+    serverAddr.sin_family = AF_INET;
+    serverAddr.sin_addr.s_addr = INADDR_ANY;
+    serverAddr.sin_port = htons(m_port);
+
+    if (bind(
+            m_serverSocket,
+            reinterpret_cast<sockaddr*>(&serverAddr),
+            sizeof(serverAddr)) < 0)
+    {
+        std::cerr << "Bind failed\n";
+        exit(EXIT_FAILURE);
+    }
+}
+
+
+void TCPServer::listenSocket()
+{
+    if (listen(m_serverSocket, 10) < 0)
+    {
+        std::cerr << "Listen failed\n";
+        exit(EXIT_FAILURE);
+    }
+
+    std::cout << "Listening on port " << m_port << '\n';
+}
+
+void TCPServer::acceptConnections()
+{
+    while (true)
+    {
+        int clientSocket = accept(m_serverSocket, nullptr, nullptr);
+
+        if (clientSocket < 0)
+        {
+            std::cerr << "Accept failed\n";
+            continue;
+        }
+
+        std::cout << "Client connected\n";
+
+
+        char buffer[4096] = {};
+
+        ssize_t bytesRead = recv(
+            clientSocket,
+            buffer,
+            sizeof(buffer),
+            0);
+
+        if (bytesRead > 0)
+        {
+            std::cout << "Received:\n";
+
+            HttpRequest req = HttpParser::parseRequest(buffer);
+
+            std::cout << "Method " << req.method << std::endl;
+            std::cout << "Path " << req.path << std::endl;
+            std::cout << "Version " << req.version << std::endl;
+            
+            std::cout << std::endl;
+
+
+            for(auto it : req.header){
+                std::cout << it.first << " " << it.second  << std::endl;
+            }
+            
+            std::cout << req.body << std::endl;
+        }
+
+
+
+
+        const char* response =
+            "HTTP/1.1 200 OK\r\n"
+            "Content-Type: text/plain\r\n"
+            "Content-Length: 11\r\n"
+            "\r\n"
+            "Hello World";
+
+        send(
+            clientSocket,
+            response,
+            strlen(response),
+            0);
+
+        close(clientSocket);
+    }
+}
