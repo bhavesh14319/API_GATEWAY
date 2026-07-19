@@ -85,12 +85,12 @@ clean: CMakeFiles/api_gateway.dir/clean
 CMakeFiles/api_gateway.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 "Built target api_gateway"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Built target api_gateway"
 .PHONY : CMakeFiles/api_gateway.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/api_gateway.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles 17
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles 18
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/api_gateway.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles 0
 .PHONY : CMakeFiles/api_gateway.dir/rule
@@ -102,7 +102,7 @@ api_gateway: CMakeFiles/api_gateway.dir/rule
 # codegen rule for target.
 CMakeFiles/api_gateway.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 "Finished codegen for target api_gateway"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 "Finished codegen for target api_gateway"
 .PHONY : CMakeFiles/api_gateway.dir/codegen
 
 # clean rule for target.

@@ -489,6 +489,30 @@ src/TCPServer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/TCPServer.cpp.s
 .PHONY : src/TCPServer.cpp.s
 
+src/ThreadPool/ThreadPool.o: src/ThreadPool/ThreadPool.cpp.o
+.PHONY : src/ThreadPool/ThreadPool.o
+
+# target to build an object file
+src/ThreadPool/ThreadPool.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/ThreadPool/ThreadPool.cpp.o
+.PHONY : src/ThreadPool/ThreadPool.cpp.o
+
+src/ThreadPool/ThreadPool.i: src/ThreadPool/ThreadPool.cpp.i
+.PHONY : src/ThreadPool/ThreadPool.i
+
+# target to preprocess a source file
+src/ThreadPool/ThreadPool.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/ThreadPool/ThreadPool.cpp.i
+.PHONY : src/ThreadPool/ThreadPool.cpp.i
+
+src/ThreadPool/ThreadPool.s: src/ThreadPool/ThreadPool.cpp.s
+.PHONY : src/ThreadPool/ThreadPool.s
+
+# target to generate assembly for a file
+src/ThreadPool/ThreadPool.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/ThreadPool/ThreadPool.cpp.s
+.PHONY : src/ThreadPool/ThreadPool.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -567,6 +591,9 @@ help:
 	@echo "... src/TCPServer.o"
 	@echo "... src/TCPServer.i"
 	@echo "... src/TCPServer.s"
+	@echo "... src/ThreadPool/ThreadPool.o"
+	@echo "... src/ThreadPool/ThreadPool.i"
+	@echo "... src/ThreadPool/ThreadPool.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

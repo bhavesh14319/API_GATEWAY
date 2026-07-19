@@ -20,9 +20,8 @@ void InitializeMiddleware()
     m_middlewareChain.addMiddleware(MiddlewareFactory::create("rateLimiter"));
 }
 
-TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1) {
+TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1),m_threadPool(4) {
     InitializeMiddleware();
-
 };
 
 void TCPServer::start()
@@ -73,21 +72,9 @@ void TCPServer::listenSocket()
     std::cout << "Listening on port " << m_port << '\n';
 }
 
-void TCPServer::acceptConnections()
-{
-    sockaddr_in clientAddress;
-    socklen_t clientAddressLength = sizeof(clientAddress);
-    Router router;
-    while (true)
-    {
-        int clientSocket = accept(m_serverSocket, (sockaddr*) &clientAddress, &clientAddressLength);
+void TCPServer::handleClient(int clientSocket,sockaddr_in clientAddress){
 
-        if (clientSocket < 0)
-        {
-            std::cerr << "Accept failed\n";
-            continue;
-        }
-
+       
         std::cout << "Client connected\n";
 
         char buffer[4096] = {};
@@ -120,7 +107,7 @@ void TCPServer::acceptConnections()
             }
             else
             {
-                response = router.route(req);
+                response = m_router.route(req);
                 std::string res = response.serialize();
 
                 send(
@@ -132,5 +119,28 @@ void TCPServer::acceptConnections()
         }
 
         close(clientSocket);
+}
+
+void TCPServer::acceptConnections()
+{
+    sockaddr_in clientAddress;
+    socklen_t clientAddressLength = sizeof(clientAddress);
+   
+    while (true)
+    {
+        int clientSocket = accept(m_serverSocket, (sockaddr*) &clientAddress, &clientAddressLength);
+
+        if (clientSocket < 0)
+        {
+            std::cerr << "Accept failed\n";
+            continue;
+        }
+
+
+        m_threadPool.enqueue([this,clientSocket,clientAddress](){
+            handleClient(clientSocket,clientAddress);
+        });
+
+
     }
 }

@@ -2,6 +2,7 @@
 #include <unordered_map>
 #include <vector>
 #include "Models/Order.h"
+#include <mutex>
 
 
 class OrderRepository{
@@ -13,6 +14,8 @@ public:
     std::vector<Order> getAllOrders() const;
 
 private:
+
+    mutable std::mutex m_mutex;
     std::unordered_map<int,Order> m_orders;
 
 

@@ -30,6 +30,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/api_gateway.dir/src/Services/OrderService.cpp.o.d"
   "CMakeFiles/api_gateway.dir/src/TCPServer.cpp.o"
   "CMakeFiles/api_gateway.dir/src/TCPServer.cpp.o.d"
+  "CMakeFiles/api_gateway.dir/src/ThreadPool/ThreadPool.cpp.o"
+  "CMakeFiles/api_gateway.dir/src/ThreadPool/ThreadPool.cpp.o.d"
   "CMakeFiles/api_gateway.dir/src/main.cpp.o"
   "CMakeFiles/api_gateway.dir/src/main.cpp.o.d"
   "api_gateway"

@@ -7,6 +7,9 @@ RateLimiterMiddleware::RateLimiterMiddleware(int maxReqCount, int winSec){
 
 
 bool RateLimiterMiddleware::process(HttpRequest& request, HttpResponse& response){
+
+    std::lock_guard<std::mutex> lock(m_mutex);
+
     time_t currTime = time(nullptr);
 
     auto it  = m_clients.find(request.clientIp);
