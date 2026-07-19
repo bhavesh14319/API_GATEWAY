@@ -345,6 +345,30 @@ src/Middlewares/MiddlewareFactory.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.s
 .PHONY : src/Middlewares/MiddlewareFactory.cpp.s
 
+src/Middlewares/RateLimiterMiddleware.o: src/Middlewares/RateLimiterMiddleware.cpp.o
+.PHONY : src/Middlewares/RateLimiterMiddleware.o
+
+# target to build an object file
+src/Middlewares/RateLimiterMiddleware.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/RateLimiterMiddleware.cpp.o
+.PHONY : src/Middlewares/RateLimiterMiddleware.cpp.o
+
+src/Middlewares/RateLimiterMiddleware.i: src/Middlewares/RateLimiterMiddleware.cpp.i
+.PHONY : src/Middlewares/RateLimiterMiddleware.i
+
+# target to preprocess a source file
+src/Middlewares/RateLimiterMiddleware.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/RateLimiterMiddleware.cpp.i
+.PHONY : src/Middlewares/RateLimiterMiddleware.cpp.i
+
+src/Middlewares/RateLimiterMiddleware.s: src/Middlewares/RateLimiterMiddleware.cpp.s
+.PHONY : src/Middlewares/RateLimiterMiddleware.s
+
+# target to generate assembly for a file
+src/Middlewares/RateLimiterMiddleware.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/RateLimiterMiddleware.cpp.s
+.PHONY : src/Middlewares/RateLimiterMiddleware.cpp.s
+
 src/Repository/OrderRepository.o: src/Repository/OrderRepository.cpp.o
 .PHONY : src/Repository/OrderRepository.o
 
@@ -525,6 +549,9 @@ help:
 	@echo "... src/Middlewares/MiddlewareFactory.o"
 	@echo "... src/Middlewares/MiddlewareFactory.i"
 	@echo "... src/Middlewares/MiddlewareFactory.s"
+	@echo "... src/Middlewares/RateLimiterMiddleware.o"
+	@echo "... src/Middlewares/RateLimiterMiddleware.i"
+	@echo "... src/Middlewares/RateLimiterMiddleware.s"
 	@echo "... src/Repository/OrderRepository.o"
 	@echo "... src/Repository/OrderRepository.i"
 	@echo "... src/Repository/OrderRepository.s"

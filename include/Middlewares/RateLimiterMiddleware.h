@@ -1,9 +1,25 @@
 #pragma once
 
 #include "Middlewares/InterfaceMiddleware.h"
+#include <ctime>
+#include <unordered_map>
+
+struct clientInfo{
+    int reqCount;
+    time_t windowStart;
+}; 
 
 class RateLimiterMiddleware : public InterfaceMiddleware{
 public:
+    
+    RateLimiterMiddleware(int maxReq=3,int windoSec = 30);
+
     bool process(HttpRequest& request, HttpResponse& response) override;
+
+private:
+    int m_maxReq;
+    int m_windowSec;
+
+    std::unordered_map<std::string, clientInfo> m_clients;
 
 };

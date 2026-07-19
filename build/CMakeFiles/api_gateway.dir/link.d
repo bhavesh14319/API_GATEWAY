@@ -15,6 +15,7 @@ api_gateway: \
   CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.o \
   CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o \
   CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o \
+  CMakeFiles/api_gateway.dir/src/Middlewares/RateLimiterMiddleware.cpp.o \
   CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o \
   CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
@@ -77,6 +78,8 @@ CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.o:
 CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o:
 
 CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o:
+
+CMakeFiles/api_gateway.dir/src/Middlewares/RateLimiterMiddleware.cpp.o:
 
 CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o:
 

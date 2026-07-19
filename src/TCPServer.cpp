@@ -17,6 +17,7 @@ void InitializeMiddleware()
 {
     m_middlewareChain.addMiddleware(MiddlewareFactory::create("Logger"));
     m_middlewareChain.addMiddleware(MiddlewareFactory::create("Auth"));
+    m_middlewareChain.addMiddleware(MiddlewareFactory::create("rateLimiter"));
 }
 
 TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1) {

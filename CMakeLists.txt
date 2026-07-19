@@ -35,8 +35,10 @@ add_executable(
     #Middlewares
     src/Middlewares/LoggerMiddleware.cpp
     src/Middlewares/AuthMiddleware.cpp
+    src/Middlewares/RateLimiterMiddleware.cpp
     src/Middlewares/MiddlewareChain.cpp
     src/Middlewares/MiddlewareFactory.cpp
+
     
 
 

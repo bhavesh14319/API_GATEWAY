@@ -18,6 +18,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o.d"
   "CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o"
   "CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o.d"
+  "CMakeFiles/api_gateway.dir/src/Middlewares/RateLimiterMiddleware.cpp.o"
+  "CMakeFiles/api_gateway.dir/src/Middlewares/RateLimiterMiddleware.cpp.o.d"
   "CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.o"
   "CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.o.d"
   "CMakeFiles/api_gateway.dir/src/Router.cpp.o"
