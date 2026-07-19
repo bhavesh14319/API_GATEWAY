@@ -32,5 +32,12 @@ add_executable(
 
     src/Repository/OrderRepository.cpp
 
+    #Middlewares
+    src/Middlewares/LoggerMiddleware.cpp
+    src/Middlewares/AuthMiddleware.cpp
+    src/Middlewares/MiddlewareChain.cpp
+    src/Middlewares/MiddlewareFactory.cpp
+    
+
 
 )

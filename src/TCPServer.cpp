@@ -7,7 +7,22 @@
 #include "HttpParser.h"
 #include "Router.h"
 
-TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1) {};
+#include "Middlewares/MiddlwareChain.h"
+
+#include "Middlewares/MiddlewareFactory.h"
+
+MiddlewareChain m_middlewareChain;
+
+void InitializeMiddleware()
+{
+    m_middlewareChain.addMiddleware(MiddlewareFactory::create("Logger"));
+    m_middlewareChain.addMiddleware(MiddlewareFactory::create("Auth"));
+}
+
+TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1) {
+    InitializeMiddleware();
+
+};
 
 void TCPServer::start()
 {
@@ -59,10 +74,12 @@ void TCPServer::listenSocket()
 
 void TCPServer::acceptConnections()
 {
+    sockaddr_in clientAddress;
+    socklen_t clientAddressLength = sizeof(clientAddress);
     Router router;
     while (true)
     {
-        int clientSocket = accept(m_serverSocket, nullptr, nullptr);
+        int clientSocket = accept(m_serverSocket, (sockaddr*) &clientAddress, &clientAddressLength);
 
         if (clientSocket < 0)
         {
@@ -86,32 +103,33 @@ void TCPServer::acceptConnections()
             std::cout << "Received:\n";
 
             HttpRequest req = HttpParser::parseRequest(buffer);
+            
+            req.clientIp = inet_ntoa(clientAddress.sin_addr);
 
-            std::cout << "Method " << req.method << std::endl;
-            std::cout << "Path " << req.path << std::endl;
-            std::cout << "Version " << req.version << std::endl;
+            bool shouldProceed = m_middlewareChain.execute(req, response);
 
-            std::cout << std::endl;
-
-            for (auto it : req.header)
+            if (!shouldProceed)
             {
-                std::cout << "Header: "<<  it.first << " " << it.second << std::endl;
+                std::string serialize = response.serialize();
+                send(
+                    clientSocket,
+                    serialize.c_str(),
+                    serialize.size(),
+                    0);
             }
+            else
+            {
+                response = router.route(req);
+                std::string res = response.serialize();
 
-            std::cout <<"Body " << req.body << std::endl;
-
-            response = router.route(req);
+                send(
+                    clientSocket,
+                    res.c_str(),
+                    res.size(),
+                    0);
+            }
         }
-        std::string res = response.serialize();
 
-        send(
-            clientSocket,
-            res.c_str(),
-            res.size(),
-            0);
-
-        std::cout << "Closing socket " << clientSocket << std::endl;
         close(clientSocket);
-        std::cout << "Closed socket " << clientSocket << std::endl;
     }
 }

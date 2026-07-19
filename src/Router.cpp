@@ -6,7 +6,7 @@ HttpResponse Router::route(const HttpRequest& request){
 
     HttpResponse response;
 
-    std::cout << request.method << "-----" << request.path <<std::endl;
+    
     
     if(request.method == "GET" && request.path=="/health"){
         return m_healthHandler.handle(request);
@@ -14,7 +14,9 @@ HttpResponse Router::route(const HttpRequest& request){
         
     }
     else if(request.method == "POST" && request.path == "/order"){
-        std::cout << "entry in routing" << std::endl;
+
+        std::cout<<  "body " << request.body << std::endl;
+      
         return m_orderHandler.handle(request);
 
     }

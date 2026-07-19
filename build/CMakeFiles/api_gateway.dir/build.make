@@ -226,6 +226,62 @@ CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/bhavesh/Projects/CPP_API_GATEWAY/src/Repository/OrderRepository.cpp -o CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.s
 
+CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o: CMakeFiles/api_gateway.dir/flags.make
+CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o: /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/LoggerMiddleware.cpp
+CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o: CMakeFiles/api_gateway.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o -MF CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o.d -o CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o -c /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/LoggerMiddleware.cpp
+
+CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/LoggerMiddleware.cpp > CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.i
+
+CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/LoggerMiddleware.cpp -o CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.s
+
+CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o: CMakeFiles/api_gateway.dir/flags.make
+CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o: /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/AuthMiddleware.cpp
+CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o: CMakeFiles/api_gateway.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o -MF CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o.d -o CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o -c /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/AuthMiddleware.cpp
+
+CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/AuthMiddleware.cpp > CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.i
+
+CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/AuthMiddleware.cpp -o CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.s
+
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o: CMakeFiles/api_gateway.dir/flags.make
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o: /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareChain.cpp
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o: CMakeFiles/api_gateway.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o -MF CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o.d -o CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o -c /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareChain.cpp
+
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareChain.cpp > CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.i
+
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareChain.cpp -o CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.s
+
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o: CMakeFiles/api_gateway.dir/flags.make
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o: /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareFactory.cpp
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o: CMakeFiles/api_gateway.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o -MF CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o.d -o CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o -c /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareFactory.cpp
+
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareFactory.cpp > CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.i
+
+CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/bhavesh/Projects/CPP_API_GATEWAY/src/Middlewares/MiddlewareFactory.cpp -o CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.s
+
 # Object files for target api_gateway
 api_gateway_OBJECTS = \
 "CMakeFiles/api_gateway.dir/src/main.cpp.o" \
@@ -238,7 +294,11 @@ api_gateway_OBJECTS = \
 "CMakeFiles/api_gateway.dir/src/Handlers/OrderHandler.cpp.o" \
 "CMakeFiles/api_gateway.dir/src/Handlers/HealthHandler.cpp.o" \
 "CMakeFiles/api_gateway.dir/src/Handlers/UserHandler.cpp.o" \
-"CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.o"
+"CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.o" \
+"CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o" \
+"CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o" \
+"CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o" \
+"CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o"
 
 # External object files for target api_gateway
 api_gateway_EXTERNAL_OBJECTS =
@@ -254,10 +314,14 @@ api_gateway: CMakeFiles/api_gateway.dir/src/Handlers/OrderHandler.cpp.o
 api_gateway: CMakeFiles/api_gateway.dir/src/Handlers/HealthHandler.cpp.o
 api_gateway: CMakeFiles/api_gateway.dir/src/Handlers/UserHandler.cpp.o
 api_gateway: CMakeFiles/api_gateway.dir/src/Repository/OrderRepository.cpp.o
+api_gateway: CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o
+api_gateway: CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o
+api_gateway: CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o
+api_gateway: CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o
 api_gateway: CMakeFiles/api_gateway.dir/build.make
 api_gateway: CMakeFiles/api_gateway.dir/compiler_depend.ts
 api_gateway: CMakeFiles/api_gateway.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable api_gateway"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/bhavesh/Projects/CPP_API_GATEWAY/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Linking CXX executable api_gateway"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/api_gateway.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

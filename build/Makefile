@@ -249,6 +249,102 @@ src/HttpResponse.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/HttpResponse.cpp.s
 .PHONY : src/HttpResponse.cpp.s
 
+src/Middlewares/AuthMiddleware.o: src/Middlewares/AuthMiddleware.cpp.o
+.PHONY : src/Middlewares/AuthMiddleware.o
+
+# target to build an object file
+src/Middlewares/AuthMiddleware.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.o
+.PHONY : src/Middlewares/AuthMiddleware.cpp.o
+
+src/Middlewares/AuthMiddleware.i: src/Middlewares/AuthMiddleware.cpp.i
+.PHONY : src/Middlewares/AuthMiddleware.i
+
+# target to preprocess a source file
+src/Middlewares/AuthMiddleware.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.i
+.PHONY : src/Middlewares/AuthMiddleware.cpp.i
+
+src/Middlewares/AuthMiddleware.s: src/Middlewares/AuthMiddleware.cpp.s
+.PHONY : src/Middlewares/AuthMiddleware.s
+
+# target to generate assembly for a file
+src/Middlewares/AuthMiddleware.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/AuthMiddleware.cpp.s
+.PHONY : src/Middlewares/AuthMiddleware.cpp.s
+
+src/Middlewares/LoggerMiddleware.o: src/Middlewares/LoggerMiddleware.cpp.o
+.PHONY : src/Middlewares/LoggerMiddleware.o
+
+# target to build an object file
+src/Middlewares/LoggerMiddleware.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.o
+.PHONY : src/Middlewares/LoggerMiddleware.cpp.o
+
+src/Middlewares/LoggerMiddleware.i: src/Middlewares/LoggerMiddleware.cpp.i
+.PHONY : src/Middlewares/LoggerMiddleware.i
+
+# target to preprocess a source file
+src/Middlewares/LoggerMiddleware.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.i
+.PHONY : src/Middlewares/LoggerMiddleware.cpp.i
+
+src/Middlewares/LoggerMiddleware.s: src/Middlewares/LoggerMiddleware.cpp.s
+.PHONY : src/Middlewares/LoggerMiddleware.s
+
+# target to generate assembly for a file
+src/Middlewares/LoggerMiddleware.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/LoggerMiddleware.cpp.s
+.PHONY : src/Middlewares/LoggerMiddleware.cpp.s
+
+src/Middlewares/MiddlewareChain.o: src/Middlewares/MiddlewareChain.cpp.o
+.PHONY : src/Middlewares/MiddlewareChain.o
+
+# target to build an object file
+src/Middlewares/MiddlewareChain.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.o
+.PHONY : src/Middlewares/MiddlewareChain.cpp.o
+
+src/Middlewares/MiddlewareChain.i: src/Middlewares/MiddlewareChain.cpp.i
+.PHONY : src/Middlewares/MiddlewareChain.i
+
+# target to preprocess a source file
+src/Middlewares/MiddlewareChain.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.i
+.PHONY : src/Middlewares/MiddlewareChain.cpp.i
+
+src/Middlewares/MiddlewareChain.s: src/Middlewares/MiddlewareChain.cpp.s
+.PHONY : src/Middlewares/MiddlewareChain.s
+
+# target to generate assembly for a file
+src/Middlewares/MiddlewareChain.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareChain.cpp.s
+.PHONY : src/Middlewares/MiddlewareChain.cpp.s
+
+src/Middlewares/MiddlewareFactory.o: src/Middlewares/MiddlewareFactory.cpp.o
+.PHONY : src/Middlewares/MiddlewareFactory.o
+
+# target to build an object file
+src/Middlewares/MiddlewareFactory.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.o
+.PHONY : src/Middlewares/MiddlewareFactory.cpp.o
+
+src/Middlewares/MiddlewareFactory.i: src/Middlewares/MiddlewareFactory.cpp.i
+.PHONY : src/Middlewares/MiddlewareFactory.i
+
+# target to preprocess a source file
+src/Middlewares/MiddlewareFactory.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.i
+.PHONY : src/Middlewares/MiddlewareFactory.cpp.i
+
+src/Middlewares/MiddlewareFactory.s: src/Middlewares/MiddlewareFactory.cpp.s
+.PHONY : src/Middlewares/MiddlewareFactory.s
+
+# target to generate assembly for a file
+src/Middlewares/MiddlewareFactory.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Middlewares/MiddlewareFactory.cpp.s
+.PHONY : src/Middlewares/MiddlewareFactory.cpp.s
+
 src/Repository/OrderRepository.o: src/Repository/OrderRepository.cpp.o
 .PHONY : src/Repository/OrderRepository.o
 
@@ -417,6 +513,18 @@ help:
 	@echo "... src/HttpResponse.o"
 	@echo "... src/HttpResponse.i"
 	@echo "... src/HttpResponse.s"
+	@echo "... src/Middlewares/AuthMiddleware.o"
+	@echo "... src/Middlewares/AuthMiddleware.i"
+	@echo "... src/Middlewares/AuthMiddleware.s"
+	@echo "... src/Middlewares/LoggerMiddleware.o"
+	@echo "... src/Middlewares/LoggerMiddleware.i"
+	@echo "... src/Middlewares/LoggerMiddleware.s"
+	@echo "... src/Middlewares/MiddlewareChain.o"
+	@echo "... src/Middlewares/MiddlewareChain.i"
+	@echo "... src/Middlewares/MiddlewareChain.s"
+	@echo "... src/Middlewares/MiddlewareFactory.o"
+	@echo "... src/Middlewares/MiddlewareFactory.i"
+	@echo "... src/Middlewares/MiddlewareFactory.s"
 	@echo "... src/Repository/OrderRepository.o"
 	@echo "... src/Repository/OrderRepository.i"
 	@echo "... src/Repository/OrderRepository.s"

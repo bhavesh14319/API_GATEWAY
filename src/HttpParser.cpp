@@ -16,7 +16,7 @@ HttpRequest HttpParser::parseRequest(const std::string& request){
 //         Connection: keep-alive
 //
 
-        std::cout << "Request: \n [" << request << "\n ]" << std::endl;
+        // std::cout << "Request: \n [" << request << "\n ]" << std::endl;
 
         HttpRequest httpRequest;
         std::istringstream requestStream(request);
