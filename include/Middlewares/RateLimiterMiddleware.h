@@ -4,6 +4,7 @@
 #include <ctime>
 #include <unordered_map>
 #include <mutex>
+#include "Config/config.h"
 
 struct clientInfo{
     int reqCount;
@@ -13,7 +14,7 @@ struct clientInfo{
 class RateLimiterMiddleware : public InterfaceMiddleware{
 public:
     
-    RateLimiterMiddleware(int maxReq=1000,int windoSec = 30);
+    RateLimiterMiddleware(int maxReq=Config::getInstance().getRateLimitMaxRequests(),int windoSec = Config::getInstance().getRateLimitWindowSeconds());
 
     bool process(HttpRequest& request, HttpResponse& response) override;
 

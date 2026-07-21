@@ -1,5 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/api_gateway.dir/link.d"
+  "CMakeFiles/api_gateway.dir/src/Config/config.cpp.o"
+  "CMakeFiles/api_gateway.dir/src/Config/config.cpp.o.d"
   "CMakeFiles/api_gateway.dir/src/Handlers/HealthHandler.cpp.o"
   "CMakeFiles/api_gateway.dir/src/Handlers/HealthHandler.cpp.o.d"
   "CMakeFiles/api_gateway.dir/src/Handlers/OrderHandler.cpp.o"

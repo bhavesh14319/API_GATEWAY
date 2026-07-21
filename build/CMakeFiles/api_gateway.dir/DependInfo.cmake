@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/bhavesh/Projects/CPP_API_GATEWAY/src/Config/config.cpp" "CMakeFiles/api_gateway.dir/src/Config/config.cpp.o" "gcc" "CMakeFiles/api_gateway.dir/src/Config/config.cpp.o.d"
   "/home/bhavesh/Projects/CPP_API_GATEWAY/src/Handlers/HealthHandler.cpp" "CMakeFiles/api_gateway.dir/src/Handlers/HealthHandler.cpp.o" "gcc" "CMakeFiles/api_gateway.dir/src/Handlers/HealthHandler.cpp.o.d"
   "/home/bhavesh/Projects/CPP_API_GATEWAY/src/Handlers/OrderHandler.cpp" "CMakeFiles/api_gateway.dir/src/Handlers/OrderHandler.cpp.o" "gcc" "CMakeFiles/api_gateway.dir/src/Handlers/OrderHandler.cpp.o.d"
   "/home/bhavesh/Projects/CPP_API_GATEWAY/src/Handlers/UserHandler.cpp" "CMakeFiles/api_gateway.dir/src/Handlers/UserHandler.cpp.o" "gcc" "CMakeFiles/api_gateway.dir/src/Handlers/UserHandler.cpp.o.d"

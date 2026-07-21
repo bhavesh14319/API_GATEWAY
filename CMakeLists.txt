@@ -40,6 +40,8 @@ add_executable(
     src/Middlewares/MiddlewareFactory.cpp
     src/ThreadPool/ThreadPool.cpp
     
+    #config
+    src/Config/config.cpp
 
 
 )

@@ -6,6 +6,7 @@
 #include <iostream>
 #include "HttpParser.h"
 #include "Router.h"
+#include "Config/config.h"
 
 #include "Middlewares/MiddlwareChain.h"
 
@@ -20,9 +21,17 @@ void InitializeMiddleware()
     m_middlewareChain.addMiddleware(MiddlewareFactory::create("rateLimiter"));
 }
 
-TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1),m_threadPool(4) {
+TCPServer::TCPServer(int port) : m_port(port), m_serverSocket(-1),m_threadPool(Config::getInstance().getThreadPoolSize()),m_isRunning(true) {
     InitializeMiddleware();
 };
+
+void TCPServer::stop(){
+
+    std::cout << "Stopping TCP Server" << std::endl;
+
+    m_isRunning = false;
+    close(m_serverSocket);
+}
 
 void TCPServer::start()
 {
@@ -77,6 +86,8 @@ void TCPServer::handleClient(int clientSocket,sockaddr_in clientAddress){
        
         std::cout << "Client connected\n";
 
+        std::cout << "Getting Processed By "  << std::this_thread::get_id() << std::endl;
+
         char buffer[4096] = {};
 
         ssize_t bytesRead = recv(
@@ -119,6 +130,7 @@ void TCPServer::handleClient(int clientSocket,sockaddr_in clientAddress){
         }
 
         close(clientSocket);
+        sleep(1);
 }
 
 void TCPServer::acceptConnections()
@@ -126,7 +138,7 @@ void TCPServer::acceptConnections()
     sockaddr_in clientAddress;
     socklen_t clientAddressLength = sizeof(clientAddress);
    
-    while (true)
+    while (m_isRunning)
     {
         int clientSocket = accept(m_serverSocket, (sockaddr*) &clientAddress, &clientAddressLength);
 

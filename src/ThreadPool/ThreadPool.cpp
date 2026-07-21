@@ -1,4 +1,5 @@
 #include "ThreadPool/ThreadPool.h"
+#include <iostream>
 
 ThreadPool::ThreadPool(size_t numberOfThreads) : m_shouldStop(false){
 
@@ -8,7 +9,9 @@ ThreadPool::ThreadPool(size_t numberOfThreads) : m_shouldStop(false){
 }
 
 ThreadPool::~ThreadPool(){
+    std::cout << "Stopping Thread Pool" << std::endl;
     {
+
         std::lock_guard<std::mutex> lock(m_mutex);
 
         m_shouldStop = true;

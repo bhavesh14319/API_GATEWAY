@@ -129,6 +129,30 @@ api_gateway/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/build
 .PHONY : api_gateway/fast
 
+src/Config/config.o: src/Config/config.cpp.o
+.PHONY : src/Config/config.o
+
+# target to build an object file
+src/Config/config.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Config/config.cpp.o
+.PHONY : src/Config/config.cpp.o
+
+src/Config/config.i: src/Config/config.cpp.i
+.PHONY : src/Config/config.i
+
+# target to preprocess a source file
+src/Config/config.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Config/config.cpp.i
+.PHONY : src/Config/config.cpp.i
+
+src/Config/config.s: src/Config/config.cpp.s
+.PHONY : src/Config/config.s
+
+# target to generate assembly for a file
+src/Config/config.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/api_gateway.dir/build.make CMakeFiles/api_gateway.dir/src/Config/config.cpp.s
+.PHONY : src/Config/config.cpp.s
+
 src/Handlers/HealthHandler.o: src/Handlers/HealthHandler.cpp.o
 .PHONY : src/Handlers/HealthHandler.o
 
@@ -546,6 +570,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... api_gateway"
+	@echo "... src/Config/config.o"
+	@echo "... src/Config/config.i"
+	@echo "... src/Config/config.s"
 	@echo "... src/Handlers/HealthHandler.o"
 	@echo "... src/Handlers/HealthHandler.i"
 	@echo "... src/Handlers/HealthHandler.s"

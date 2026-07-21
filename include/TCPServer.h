@@ -2,16 +2,19 @@
 #include "ThreadPool/ThreadPool.h"
 #include "Router.h"
 #include <arpa/inet.h>
+#include <atomic>
 
 
 class TCPServer{
 public:
     explicit TCPServer(int port);
     void start();
+    void stop();
 
 private:
     int m_port;
     int m_serverSocket;
+    std::atomic<bool> m_isRunning;
 
     ThreadPool m_threadPool;
     Router m_router;

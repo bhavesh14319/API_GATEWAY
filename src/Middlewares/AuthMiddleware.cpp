@@ -1,4 +1,5 @@
 #include "Middlewares/AuthMiddleware.h"
+#include "Config/config.h"
 
 AuthMiddleware::AuthMiddleware(){
     m_publicRoutes.insert("/health");
@@ -20,7 +21,7 @@ bool AuthMiddleware::process(HttpRequest& request, HttpResponse& response){
     }
     
 
-    if(it->second != "Bearer Secret"){
+    if(it->second != Config::getInstance().getAuthToken()){
          response.setStatusCode(401);
         response.setBody("Invalid Token");
         return false;
