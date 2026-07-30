@@ -1,4 +1,5 @@
 #include "Handlers/UserHandler.h"
+#include "Metrics/Metrics.h"
 #include <nlohmann/json.hpp>
 
 using json = nlohmann::json;
@@ -17,6 +18,7 @@ HttpResponse UserHandler::handle(const HttpRequest& request){
         "application/json");
 
     response.setBody(body.dump());
-
+    
+    
     return response;
 }

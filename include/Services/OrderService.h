@@ -6,13 +6,16 @@
 
 class OrderService{
     public:
+
+        explicit OrderService(OrderRepository& orderRepository);
+
         Order createOrder(const Order& order);
         OrderRepository& getOrderRepository(){
-            return m_orderRespository;
+            return m_orderRepository;
         }
 
     private:
         static std::atomic<int> m_nextOrderId;
         ExchangeSimulator m_exchangeSimulator;
-        OrderRepository m_orderRespository;
+        OrderRepository& m_orderRepository;
 };

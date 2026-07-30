@@ -15,6 +15,10 @@ void HttpResponse::setStatusCode(
     m_statusCode = statusCode;
 }
 
+int HttpResponse::getStatusCode(){
+    return m_statusCode;
+}
+
 void HttpResponse::setBody(
     const std::string& body)
 {

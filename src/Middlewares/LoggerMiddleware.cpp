@@ -1,16 +1,22 @@
 #include "Middlewares/LoggerMiddeware.h"
 #include <iostream>
+#include "Logger/Logger.h"
+#include <sstream>
 
 bool LoggerMiddleware::process(HttpRequest& request, HttpResponse & response){
 
-  std::cout
-    << "[LOG] "
-    << request.clientIp
-    << " "
-    << request.method
-    << " "
-    << request.path
-    << std::endl;
+
+  std::stringstream stream;
+
+  stream << request.method
+            << " "
+            << request.path
+            << std::endl;
+
+
+  Logger::getInstance().info(
+      stream.str()
+  );
 
     return true;
 

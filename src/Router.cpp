@@ -1,5 +1,8 @@
 #include "Router.h"
+#include "Metrics/Metrics.h"
 #include <iostream>
+
+Router::Router(OrderHandler& orderHandler) : m_orderHandler(orderHandler) {}
 
 
 HttpResponse Router::route(const HttpRequest& request){
@@ -15,7 +18,7 @@ HttpResponse Router::route(const HttpRequest& request){
     }
     else if(request.method == "POST" && request.path == "/order"){
 
-        std::cout<<  "body " << request.body << std::endl;
+    
       
         return m_orderHandler.handle(request);
 
@@ -23,6 +26,15 @@ HttpResponse Router::route(const HttpRequest& request){
 
     else if(request.method == "GET" && request.path == "/orders"){
         return m_orderHandler.getAllOrders(request);
+    }
+    
+    else if(request.method == "GET" && request.path == "/metrics"){
+        
+        return m_metricsHandler.handle(request);
+    }
+
+    else if(request.method == "GET" && request.path == "/users"){
+        return m_userHandler.handle(request);
     }
     
     else if(request.method == "GET"){
@@ -36,23 +48,24 @@ HttpResponse Router::route(const HttpRequest& request){
             catch(std::invalid_argument&){
                 response.setStatusCode(404);
                 response.setBody("Invalid Argument");
+                Metrics::getInstance().incrementFailedRequests();
                 return response;
             }
             catch(std::out_of_range&){
                 response.setStatusCode(404);
                 response.setBody("Order Id out of range");
+                Metrics::getInstance().incrementFailedRequests();
                 return response;
             }
         }
     }
-    else if(request.method == "GET" && request.path == "/users"){
-        return m_userHandler.handle(request);
-    }
+
 
 
     response.setStatusCode(404);
-        
     response.setBody("Endpoint Not Found :(");
+    
+
 
     return response;
 

@@ -1,11 +1,14 @@
 cmake_minimum_required(VERSION 3.20)
 
+
 project(CPP_API_GATEWAY)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 include_directories(include)
+
+
 
 add_executable(
     api_gateway
@@ -25,8 +28,8 @@ add_executable(
     # Handlers
     src/Handlers/OrderHandler.cpp
     src/Handlers/HealthHandler.cpp
-   
     src/Handlers/UserHandler.cpp
+    src/Handlers/MetricsHandler.cpp
 
     #repository
 
@@ -43,5 +46,22 @@ add_executable(
     #config
     src/Config/config.cpp
 
+    #Logger
+    src/Logger/Logger.cpp
+
+    #Metrics
+    src/Metrics/Metrics.cpp
+
+    #Timers
+    src/Timer/RequestTimer.cpp
+
+    #Database
+    src/Database/DBMgr.cpp
+    src/Database/ConnectionPool.cpp
+    src/Database/ConnectionGaurd.cpp
 
 )
+
+find_package(PostgreSQL REQUIRED)
+
+target_link_libraries(api_gateway PRIVATE PostgreSQL::PostgreSQL)

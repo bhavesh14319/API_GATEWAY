@@ -6,6 +6,8 @@
 
 class OrderHandler{
      public:
+        explicit OrderHandler(OrderService& orderService);
+
         HttpResponse handle(const HttpRequest& request);
         HttpResponse getAllOrders(const HttpRequest& request);
         HttpResponse getOrderById(int orderId);
@@ -14,6 +16,6 @@ class OrderHandler{
 
 
     private:
-        OrderService m_orderService;
+        OrderService& m_orderService;
         
 };

@@ -6,6 +6,7 @@ class HttpResponse{
     public:
         HttpResponse();
         void setStatusCode(int statusCode);
+        int getStatusCode();
         void setBody(const std::string& body);
 
         void addHeader(const std::string & key, const std::string & value);

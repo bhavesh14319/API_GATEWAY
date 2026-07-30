@@ -7,7 +7,7 @@
 
 class TCPServer{
 public:
-    explicit TCPServer(int port);
+    explicit TCPServer(int port, Router& router) ;
     void start();
     void stop();
 
@@ -17,7 +17,7 @@ private:
     std::atomic<bool> m_isRunning;
 
     ThreadPool m_threadPool;
-    Router m_router;
+    Router& m_router;
 
     void createSocket();
     void bindSocket();

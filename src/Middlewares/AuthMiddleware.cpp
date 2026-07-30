@@ -3,6 +3,7 @@
 
 AuthMiddleware::AuthMiddleware(){
     m_publicRoutes.insert("/health");
+    m_publicRoutes.insert("/metrics");
 }
 
 bool AuthMiddleware::process(HttpRequest& request, HttpResponse& response){
